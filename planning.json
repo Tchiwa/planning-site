@@ -2,7 +2,7 @@
  "login": "nottempoo",
  "name": "notTempoo",
  "url": "https://www.twitch.tv/nottempoo",
- "updated": "2026-12-19T19:42:36+00:00",
+ "updated": "2026-12-19T21:58:23+00:00",
  "days": {
   "0": [
    "21h",
@@ -30,8 +30,8 @@
   "2026-12-20": {
    "type": "decale",
    "slot": [
-    "21h",
-    "6h"
+    "23h",
+    "5h"
    ],
    "after": false
   }
