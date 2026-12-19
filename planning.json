@@ -2,7 +2,7 @@
  "login": "nottempoo",
  "name": "notTempoo",
  "url": "https://www.twitch.tv/nottempoo",
- "updated": "2026-12-19T17:00:57+00:00",
+ "updated": "2026-12-19T17:02:46+00:00",
  "days": {
   "0": null,
   "1": null,
@@ -22,5 +22,13 @@
    "jeux/rob-run.jpg"
   ]
  },
- "overrides": {}
+ "overrides": {
+  "2026-12-19": {
+   "type": "decale",
+   "slot": [
+    "1h",
+    "7h"
+   ]
+  }
+ }
 }
