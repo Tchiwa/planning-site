@@ -2,9 +2,13 @@
  "login": "nottempoo",
  "name": "notTempoo",
  "url": "https://www.twitch.tv/nottempoo",
- "updated": "2026-12-20T13:57:25+00:00",
+ "updated": "2026-12-20T13:59:25+00:00",
  "days": {
-  "0": null,
+  "0": [
+   "22h",
+   "1h",
+   "Live"
+  ],
   "1": [
    "21h",
    "1h",
