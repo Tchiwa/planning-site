@@ -2,7 +2,7 @@
  "login": "nottempoo",
  "name": "notTempoo",
  "url": "https://www.twitch.tv/nottempoo",
- "updated": "2026-12-29T10:35:49+00:00",
+ "updated": "2026-12-29T10:37:29+00:00",
  "days": {
   "0": [
    "21h",
@@ -17,12 +17,16 @@
    "jeux/rob-run.jpg"
   ],
   "2": [
-   "10h",
-   "9h",
+   "18h",
+   "21h",
    "rob run",
    "jeux/rob-run.jpg"
   ],
-  "3": null,
+  "3": [
+   "10h",
+   "9h",
+   "Live"
+  ],
   "4": [
    "21h",
    "0h",
